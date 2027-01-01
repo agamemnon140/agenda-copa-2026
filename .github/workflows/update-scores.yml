@@ -1,10 +1,10 @@
 name: Atualizar placares da Copa
 
-# 04:10 BRT = 07:10 UTC, todo dia em junho e julho (cron do GitHub é UTC).
-# Também pode ser disparado manualmente em Actions › Run workflow.
+# COPA ENCERRADA (final em 19/07/2026): o agendamento foi DESLIGADO em 01/01/2027.
+# O cron antigo, '10 7 * 6,7 *' (04:10 BRT, todo dia de junho e julho), não tinha ano:
+# voltaria a disparar todo dia em junho e julho de 2027 sem nada a buscar.
+# O disparo manual continua disponível em Actions › Run workflow.
 on:
-  schedule:
-    - cron: '10 7 * 6,7 *'
   workflow_dispatch:
 
 # permite ao GITHUB_TOKEN dar push na main (sem o 403 do ambiente de routines)
